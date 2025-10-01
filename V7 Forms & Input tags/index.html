@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms - Lets Learn</title>
+</head>
+
+<body>
+    <h1>Form To Apply For CWH Sigma TA</h1>
+    <div>
+        <form action="post">
+            <label for="userName">Enter UserName: </label>
+            <input type="text" name="userName" placeholder="Enter your UserName" autofocus> <!--autofocus keeps the cursor in the text field after page loads-->
+    </div>
+    <div>
+        <label for="Gender">Specify Gender</label>
+        <input type="radio" id="Male" name="gender" value="Male">
+        <!--id is used so when you click on Text in form, the radio button is selected too-->
+        <label for="Male">Male</label>
+        <input type="radio" id="Female" name="gender" value="Female">
+        <label for="Female">Female</label>
+    </div>
+    <div>
+        <input type="checkbox" id="Newsletter" name="Newsletter" value="Yes">
+        <label for="Newsletter">Subscribe to Newsletter</label>
+    </div>
+    <div>
+        <label for="Comment">Enter Comment here</label>
+        <br>
+        <textarea name="Comment" id="Comment" rows="4" placeholder="Comment.." cols="50"></textarea>
+    </div>
+    <div>
+        <select name="Fruits">
+        <option value="Apple">Apple</option>
+        <option value="Banana">Banana</option>
+        <option value="Ornage">Orange</option>
+        </select>
+    </div>
+    </form>
+</body>
+
+</html>

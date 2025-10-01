@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS selectors</title>
+    <style>
+        /*Element selector*/
+        div{
+            background-color: red;
+        }
+        /*Class selector*/
+        .green{
+            background-color:bisque ;
+        }
+         /*ID selector*/
+        #third{
+            background-color: orange;
+        }
+         /*Child selector*/
+        div>p{
+            color: blue;
+            background-color: rgb(70, 183, 183);
+        }
+         /*Descendent selector*/
+         div p{
+            background-color: rgb(30, 90, 143);
+            color: azure;
+         }
+    </style>
+</head>
+<body>
+    <div>I'm a div</Div></div>
+    <div class="green">I'm another div</div>
+    <div id="third">I'm third selector</div>
+    <div>
+        <p>I'm a Para inside div</p>
+    </div>
+    <div><span>
+        <p>I'm a para inside Span which is inside div</p>
+    </span></div>
+</body>
+</html>
